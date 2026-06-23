@@ -1,0 +1,13 @@
+# datasets
+data/raw/
+data/processed/
+
+# vector database
+vector_store/
+
+# python
+__pycache__/
+.ipynb_checkpoints/
+
+# notebook cache
+*.pyc
